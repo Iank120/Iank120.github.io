@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaPollo Hospital</title>
+
+<link rel="stylesheet" href="css/style.css">
+<script src="https://kit.fontawesome.com/a2e0e6ad65.js"></script>
+
+</head>
+<body>
+
+<header class="header">
+    <div class="logo"><i class="fas fa-hospital"></i> NovaPollo</div>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#medicos">Médicos</a>
+        <a href="#citas">Citas</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+    <div class="hero-content">
+        <h1>Atención médica profesional</h1>
+        <p>Cuidamos tu salud con tecnología y experiencia, y al recuperte te regalamos un pollo rostizado :)</p>
+        <a href="#citas" class="btn">Agendar cita</a>
+    </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+    <h2>Especialidades</h2>
+
+    <div class="grid">
+
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118">
+            <h3>Cardiología</h3>
+        </div>
+
+        <div class="card-img">
+            <img src="img/neurologia-historia-1024x683.jpg">
+            <h3>Neurología</h3>
+        </div>
+
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5">
+            <h3>Ortopedia</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- MÉDICOS -->
+<section id="medicos">
+    <h2>Equipo Médico</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <h3>Dr. Juan Pérez</h3>
+            <p>Cardiólogo</p>
+        </div>
+
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg">
+            <h3>Dra. Ana López</h3>
+            <p>Neuróloga</p>
+        </div>
+        
+                <div class="card">
+            <img src="img/pollo.jpg">
+            <h3>Dr. Pollo Martinez</h3>
+            <p>Ortopedia</p>
+        </div>
+        
+    </div>
+    
+
+
+            
+</section>
+
+<!-- FORMULARIOS -->
+<section id="citas">
+    <h2>Servicios al Paciente</h2>
+
+    <div class="form-container">
+
+        <form id="formCitas" class="form" method="POST" action="https://script.google.com/macros/s/AKfycby85q2VBhbrPnYPnFl_HybJs7IQ-2yHxTLiPKyFTxUQHs--dVimkZoW2rapB3h4hY0-/exec">
+            <h3>Agendar Cita</h3>
+            <input name="nombre" placeholder="Nombre" required>
+            <input type="date" name="fecha" required>
+            <input type="time" name="hora" required>
+            <button>Agendar</button>
+        </form>
+
+        <form id="formExpediente" class="form" method="POST" action="https://script.google.com/macros/s/AKfycby85q2VBhbrPnYPnFl_HybJs7IQ-2yHxTLiPKyFTxUQHs--dVimkZoW2rapB3h4hY0-/exec">
+            <h3>Expediente</h3>
+            <input name="nombre" placeholder="Nombre">
+            <input name="edad" placeholder="Edad">
+            <textarea name="historial" placeholder="Historial médico"></textarea>
+            <button>Guardar</button>
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 NovaPollo Hospital</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
